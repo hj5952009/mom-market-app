@@ -1,0 +1,222 @@
+{
+ "price_volume": {
+  "period": "2026-01~2026-11 vs 2025-01~2025-11",
+  "export_value_ic_pct": 209.77927390489182,
+  "export_volume_ic_bok_pct": 18.627608016145825,
+  "dram_price_usd_pct": 204.33156887036833,
+  "flash_price_usd_pct": 188.65130137586544,
+  "value_deflated_by_dram_pct": 1.7900558442702996,
+  "value_deflated_by_flash_pct": 7.31954868324487,
+  "production_semi_pct": 7.89802601133287,
+  "capacity_semi_pct": 8.70640488568113,
+  "claim_dram_pct": -40,
+  "claim_nand_pct": -60
+ },
+ "model12": {
+  "as_of": "2026-10",
+  "horizon_m": 12,
+  "features": {
+   "cap_g12": 0.08352943328176643,
+   "util_chg12": 0.038666666666666745
+  },
+  "pred_log": -0.04860101199664507,
+  "pred_pct": -4.743888565410748,
+  "band80_pct": [
+   -52.51574571069787,
+   91.08917053548697
+  ],
+  "resid_sd_log": 0.5432045931270504
+ },
+ "model6": {
+  "as_of": "2026-10",
+  "horizon_m": 6,
+  "features": {
+   "cap_g12": 0.08352943328176643,
+   "util_chg12": 0.038666666666666745
+  },
+  "pred_log": -0.043318122609131954,
+  "pred_pct": -4.239329473756259,
+  "band80_pct": [
+   -41.291533333766765,
+   56.19733473485664
+  ],
+  "resid_sd_log": 0.38176350711916435
+ },
+ "backtest12": [
+  {
+   "model": "공급(능력·가동률)",
+   "horizon_m": 12,
+   "n": 215,
+   "rmse_log": 0.5312039373331853,
+   "direction_hit_pct": 53.48837209302325,
+   "corr_pred_actual": 0.2701000947641779,
+   "rmse_vs_baseline_pct": -9.137831534085484
+  },
+  {
+   "model": "가격 추세만(평균회귀)",
+   "horizon_m": 12,
+   "n": 215,
+   "rmse_log": 0.6030639047148167,
+   "direction_hit_pct": 51.162790697674424,
+   "corr_pred_actual": 0.09768287309749041,
+   "rmse_vs_baseline_pct": 3.1537800359724644
+  },
+  {
+   "model": "공급+가격 추세",
+   "horizon_m": 12,
+   "n": 215,
+   "rmse_log": 0.5523977767388731,
+   "direction_hit_pct": 53.02325581395348,
+   "corr_pred_actual": 0.1686286135259761,
+   "rmse_vs_baseline_pct": -5.512635877240635
+  },
+  {
+   "model": "기준선(과거 평균)",
+   "horizon_m": 12,
+   "n": 215,
+   "rmse_log": 0.5846260839927653,
+   "direction_hit_pct": 51.162790697674424,
+   "corr_pred_actual": 0.05146967760699873,
+   "rmse_vs_baseline_pct": 0.0
+  }
+ ],
+ "backtest6": [
+  {
+   "model": "공급(능력·가동률)",
+   "horizon_m": 6,
+   "n": 221,
+   "rmse_log": 0.3703234022021441,
+   "direction_hit_pct": 50.2262443438914,
+   "corr_pred_actual": -0.0040158886797985495,
+   "rmse_vs_baseline_pct": 2.957077292168453
+  },
+  {
+   "model": "가격 추세만(평균회귀)",
+   "horizon_m": 6,
+   "n": 221,
+   "rmse_log": 0.37080140797641375,
+   "direction_hit_pct": 49.7737556561086,
+   "corr_pred_actual": 0.016935817151603416,
+   "rmse_vs_baseline_pct": 3.089972154213161
+  },
+  {
+   "model": "공급+가격 추세",
+   "horizon_m": 6,
+   "n": 221,
+   "rmse_log": 0.3733522954551252,
+   "direction_hit_pct": 52.488687782805435,
+   "corr_pred_actual": -0.021404693005983078,
+   "rmse_vs_baseline_pct": 3.799168272383313
+  },
+  {
+   "model": "기준선(과거 평균)",
+   "horizon_m": 6,
+   "n": 221,
+   "rmse_log": 0.3596871744438235,
+   "direction_hit_pct": 49.7737556561086,
+   "corr_pred_actual": 0.07982721083195955,
+   "rmse_vs_baseline_pct": 0.0
+  }
+ ],
+ "coefs12": [
+  {
+   "feature": "cap_g12",
+   "coef": -1.657111217535134,
+   "effect_of_1sd": -0.18889539270339015
+  },
+  {
+   "feature": "util_chg12",
+   "coef": -0.5993702630847341,
+   "effect_of_1sd": -0.07618753149092969
+  }
+ ],
+ "cycles": {
+  "up_median_m": 9.0,
+  "up_mean_m": 11.444444444444445,
+  "down_median_m": 20.0,
+  "down_mean_m": 17.666666666666668,
+  "n_up": 9,
+  "n_down": 9,
+  "claim_up_m": 18,
+  "claim_down_m": 30,
+  "claim_period_m": 48,
+  "down_median_fall_pct": -59.46029946797813,
+  "recent_up_mean_m": 18.666666666666668,
+  "recent_down_mean_m": 24.333333333333332,
+  "recent_n": 6,
+  "current_up_months": 39,
+  "current_up_change_pct": 537.1440113108463,
+  "max_past_up_months": 25,
+  "max_past_up_change_pct": 248.94846469125844
+ },
+ "fx": {
+  "fx_recent3": 1345.7533333333333,
+  "fx_prev3": 1477.01,
+  "fx_recent3_label": "2026-09~2026-11",
+  "fx_prev3_label": "2026-06~2026-08",
+  "fx_last": 1340.6,
+  "fx_last_month": "2026-11",
+  "fair_fx_claim": 1150,
+  "op_effect_recent_vs_prev_pct": -18.375933333333336,
+  "op_effect_last_vs_prev_pct": -19.097400000000015,
+  "gap_vs_fair_won": 190.5999999999999,
+  "claim_1y_fx": "1,300원 초반"
+ },
+ "micron": {
+  "n_down_guides": 13,
+  "down_then_price_fell": 9,
+  "median_6m_after_down_guide": -12.380307573266268,
+  "n_up_guides": 17,
+  "up_then_price_fell": 4,
+  "median_6m_after_up_guide": 18.201449946012648,
+  "n_small_down_guides": 5,
+  "small_down_then_fell": 2,
+  "latest_guide_minus_actual": -0.75
+ },
+ "china": {
+  "slope_pp_per_q": 1.4999999999999996,
+  "latest": 10.0,
+  "quarters_to_20pct_linear": 6.666666666666669
+ },
+ "scenario_meta": {
+  "peak_assumed": "2026-11",
+  "peak_value_est": 315.45,
+  "peak_kind": "최신 실제값",
+  "falling": false,
+  "est_next": null,
+  "consensus": {
+   "quarter": "2026Q4",
+   "range": "10~15%",
+   "announced": "2026-09-30",
+   "path": {
+    "2026-09": 289.16,
+    "2026-10": 311.709384,
+    "2026-11": 317.52,
+    "2026-12": 323.33061599999996
+   }
+  },
+  "last_actual_month": "2026-11",
+  "last_actual": 315.45,
+  "level_2022_jul_aug": 90.45,
+  "model_12m_target_month": "2027-11",
+  "model_12m_point": 300.4854035204118,
+  "model_12m_lo": 149.78908015560356,
+  "model_12m_hi": 602.7907884541936,
+  "A_12m_median_pct_vs_peak": -47.49017109128019,
+  "B_12m_pct_vs_peak": -39.32759423854514,
+  "full_reversion_pct": -71.32667617689015
+ },
+ "supply_latest": {
+  "capacity": 205.9,
+  "util_sa": 102.9,
+  "util_sa_3m": 99.93333333333335,
+  "prod": 211.8711,
+  "prod_3m": 211.6122333333333,
+  "cap_yoy": 8.71172122492081,
+  "prod_yoy_3m": 12.922492120073702,
+  "util_norm": 103.0,
+  "cut_depth": 2.977346278317139,
+  "cap_minus_prod": -4.210770895152892
+ },
+ "supply_latest_month": "2026-10"
+}
